@@ -1,25 +1,25 @@
-# Hold On to Your Butts
+# hold on to your butts
 
-One GIF and one tiny dinosaur. [hold-on-to-your-butts.com](https://hold-on-to-your-butts.com)
+one gif and one tiny dinosaur. [hold-on-to-your-butts.com](https://hold-on-to-your-butts.com)
 
-## A brief history
+## a brief history
 
-Okay. Sit down. Not there. There.
+okay. sit down. not there. there.
 
-This GIF is old. Like, OLD old. Older than the internet. Older than electricity. Older than your dad's jokes, and those are basically fossils.
+this gif is old. like, *old* old. older than the internet. older than electricity. older than your dad's jokes, and those are basically fossils.
 
-Some guy carved it into a rock around 3000 BC. A rock. It played at twelve frames per century, which is honestly a better frame rate than our TV. Every scribe who tried to translate it came back with the same five words and an uncontrollable urge to grab their own butt. Science can't explain it. I can, but I won't, because that's how you stay powerful.
+some guy carved it into a rock around 3000 bc. a rock. it played at twelve frames per century, which is honestly a better frame rate than our tv. every scribe who tried to translate it came back with the same five words and an uncontrollable urge to grab their own butt. science can't explain it. i can, but i won't, because that's how you stay powerful.
 
-A pharaoh had it painted on his tomb ceiling so it would be the last thing he saw before anything happened. Respect. Roman generals flashed it at their armies before battle. Monks locked it in a box that said "do not open unless things are about to get weird," and then, obviously, they opened it. One Viking held it upside down for forty years and nobody had the heart to tell him.
+a pharaoh had it painted on his tomb ceiling so it would be the last thing he saw before anything happened. respect. roman generals flashed it at their armies before battle. monks locked it in a box that said "do not open unless things are about to get weird," and then, obviously, they opened it. one viking held it upside down for forty years and nobody had the heart to tell him.
 
-In 1997 it got smuggled onto the internet over a 56k modem. Took eleven days and two phone lines. Somebody's mom picked up the phone halfway through and almost ruined everything. We don't talk about Gary.
+in 1997 it got smuggled onto the internet over a 56k modem. took eleven days and two phone lines. somebody's mom picked up the phone halfway through and almost ruined everything. we don't talk about gary.
 
-It's been compressed and re-uploaded and screenshotted so many times that maybe four percent of the original pixels are left. Those four percent? Tough as nails. Survivors.
+it's been compressed and re-uploaded and screenshotted so many times that maybe four percent of the original pixels are left. those four percent? tough as nails. survivors.
 
-The tiny dinosaur has been with it the whole time. Nobody knows why. Don't ask. I asked once. I don't want to talk about it.
+the tiny dinosaur has been with it the whole time. nobody knows why. don't ask. i asked once. i don't want to talk about it.
 
-Now it lives here, under glass, 498 pixels wide. Do not tap the glass. I'm serious. I will know.
+now it lives here, under glass, 498 pixels wide. do not tap the glass. i'm serious. i will know.
 
-## The fine print
+## the fine print
 
-It's a joke. Non-commercial, made for laughs. I don't own the GIF or anything in it, and I'm not affiliated with the people who do.
+it's a joke. non-commercial, made for laughs. i don't own the gif or anything in it, and i'm not affiliated with the people who do.
